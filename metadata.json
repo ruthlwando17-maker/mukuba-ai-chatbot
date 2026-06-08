@@ -1,0 +1,6 @@
+{
+  "name": "Mukuba University AI Student Support Assistant",
+  "description": "A highly-polished virtual assistant powered by dynamic RAG that answers sessional questions on course registrations, tuition fees, on-campus hostels boarding, and continuous academic results for student portal guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
